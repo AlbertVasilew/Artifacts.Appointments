@@ -1,0 +1,7 @@
+Application Up Instructions
+
+1. Place default.conf in /etc/nginx/sites-available/default.conf
+2. Install certbot certificates
+3. Clone git repos for frontend and backend in /root/repos
+4. Install docker
+5. Run docker compose up -d --build in this directory
